@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-search-readiness-auditor",
+  "title": "Bulk SEO & AI Search Readiness Auditor",
+  "description": "Audit websites in bulk for ChatGPT, Perplexity, and Google AI visibility—checks JSON-LD schema, llms.txt, AI bot permissions, and generates agency pitch summaries.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}
