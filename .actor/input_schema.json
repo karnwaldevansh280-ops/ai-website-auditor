@@ -1,0 +1,30 @@
+{
+  "title": "Bulk AI Search Readiness Auditor Input",
+  "description": "Enter one or more website URLs to audit their readiness for AI answer engines (ChatGPT, Gemini, Perplexity) and traditional SEO.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs to Audit",
+      "type": "array",
+      "description": "Paste a list of website URLs or domains (e.g., https://example.com).",
+      "editor": "stringList",
+      "prefill": [
+        "https://example.com",
+        "https://www.python.org"
+      ]
+    },
+    "maxConcurrency": {
+      "title": "Parallel Workers",
+      "type": "integer",
+      "description": "Number of websites to audit at the same time (1 to 20).",
+      "editor": "number",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}
